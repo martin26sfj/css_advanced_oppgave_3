@@ -1,10 +1,218 @@
 <!doctype html>
-<html lang="en">
+<html lang="no">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Document</title>
+    <title>CSS Animation & Transform</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap"
+      rel="stylesheet"
+    />
     <link rel="stylesheet" href="style.css" />
   </head>
-  <body></body>
+  <body>
+    <!-- ============================
+       SEKSJON 1: HEADER
+  ============================= -->
+    <header>
+      <p class="header-tag">CSS Animation · Transition · Transform</p>
+      <h1 class="header-title">CSS i<br /><span>praksis</span></h1>
+      <p class="header-sub">
+        En demo av animasjoner, overganger og transformasjoner.
+      </p>
+      <a href="#animasjoner" class="header-btn">Se demoene ↓</a>
+      <div class="scroll-hint">Scroll</div>
+    </header>
+
+    <!-- ============================
+       SEKSJON 2: MAIN / DEMOER
+  ============================= -->
+    <main>
+      <!-- ANIMASJON-SEKSJON -->
+      <section class="animation-section" id="animasjoner">
+        <h2 class="section-title">
+          <span class="skew-heading">Animasjoner</span> i bevegelse
+        </h2>
+        <p class="section-desc">
+          Alle elementene under bruker <code>@keyframes</code> med minst tre
+          trinn (0%, 50%, 100%).
+        </p>
+
+        <div class="demo-row">
+          <div class="bounce-demo">
+            <h3>Hoppende ball</h3>
+            <div class="bounce-arena">
+              <div class="ball"></div>
+              <div class="ball-shadow"></div>
+            </div>
+            <p class="demo-note">bounce + scaleX/Y</p>
+          </div>
+
+          <div class="spinner-demo">
+            <h3>Roterende ring</h3>
+            <div class="spinner-ring"></div>
+            <p class="demo-note">spinRing · linear · infinite</p>
+          </div>
+
+          <div class="float-demo">
+            <h3>Flytende element</h3>
+            <div class="floating-box">CSS</div>
+            <p class="demo-note">translateY + rotate</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- TRANSFORM-SEKSJON -->
+      <section class="transform-section">
+        <h2 class="section-title">
+          CSS <span class="accent2">Transform</span>
+        </h2>
+        <p class="section-desc">
+          Hover over kortene for å se rotate, scale, skew og translate i aksjon.
+        </p>
+
+        <div class="transform-grid">
+          <div class="transform-card t-rotate">
+            <div class="icon">↻</div>
+            <h4>rotate()</h4>
+            <p>Hover for 180° rotasjon</p>
+          </div>
+          <div class="transform-card t-scale">
+            <div class="icon">⤢</div>
+            <h4>scale()</h4>
+            <p>Zoom med fjæring</p>
+          </div>
+          <div class="transform-card t-skew">
+            <div class="icon">//</div>
+            <h4>skew()</h4>
+            <p>Skråstilt effekt</p>
+          </div>
+          <div class="transform-card t-translate">
+            <div class="icon">→</div>
+            <h4>translate()</h4>
+            <p>Beveg i XY-aksen</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- BILDE / LENKE SEKSJON -->
+      <section class="image-section">
+        <h2 class="section-title">
+          Hover-<span class="accent3">Transitions</span>
+        </h2>
+        <p class="section-desc">
+          Bildene bruker <code>transition</code> +
+          <code>transform: scale()</code> ved hover. Lenkene under bruker en
+          animert understrek.
+        </p>
+
+        <div class="links-row">
+          <a href="#" class="fancy-link">Om CSS-animasjon</a>
+          <a href="#" class="fancy-link">MDN Docs</a>
+          <a href="#" class="fancy-link">Les mer her</a>
+          <a href="#" class="fancy-link">Eksempler</a>
+        </div>
+
+        <div class="image-grid">
+          <div class="img-wrapper">
+            <img
+              src="https://picsum.photos/seed/aurora/600/400"
+              alt="Fargerik abstrakt bakgrunn"
+            />
+            <div class="overlay"><span>Zoom + Rotate</span></div>
+          </div>
+          <div class="img-wrapper">
+            <img
+              src="https://picsum.photos/seed/neon/600/400"
+              alt="Neon farger"
+            />
+            <div class="overlay"><span>Brightness + Scale</span></div>
+          </div>
+          <div class="img-wrapper">
+            <img
+              src="https://picsum.photos/seed/geo/600/400"
+              alt="Geometrisk mønster"
+            />
+            <div class="overlay"><span>Saturation boost</span></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- BONUS: INTERAKTIVE FLIP-KORT -->
+      <section class="bonus-section">
+        <h2 class="section-title">
+          Interaktive <span class="accent">Flip-kort</span>
+        </h2>
+        <p class="section-desc">
+          Hover over kortene. De fliper med <code>rotateY(180deg)</code>, og
+          ikonet bruker en kombinasjon av <code>scale</code> +
+          <code>rotate</code> + <code>transition</code>.
+        </p>
+
+        <div class="cards-row">
+          <div class="flip-card" tabindex="0" aria-label="Flip-kort: Animasjon">
+            <div class="flip-inner">
+              <div class="flip-front">
+                <div class="big-icon">@</div>
+                <h3>Animasjon</h3>
+                <p>Hover for å lese mer</p>
+              </div>
+              <div class="flip-back">
+                <h3>@keyframes</h3>
+                <p>
+                  Definer trinnvise animasjoner med 0%, 50%, 100% for
+                  fullstendig kontroll over bevegelse.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="flip-card"
+            tabindex="0"
+            aria-label="Flip-kort: Transition"
+          >
+            <div class="flip-inner">
+              <div class="flip-front">
+                <div class="big-icon">⇌</div>
+                <h3>Transition</h3>
+                <p>Hover for å lese mer</p>
+              </div>
+              <div class="flip-back">
+                <h3>transition</h3>
+                <p>
+                  Jevne overganger mellom CSS-tilstander. Spesifiser egenskap,
+                  varighet og easing-funksjon.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="flip-card" tabindex="0" aria-label="Flip-kort: Transform">
+            <div class="flip-inner">
+              <div class="flip-front">
+                <div class="big-icon">⟲</div>
+                <h3>Transform</h3>
+                <p>Hover for å lese mer</p>
+              </div>
+              <div class="flip-back">
+                <h3>transform</h3>
+                <p>
+                  Roter, skaler, flytt og skjær elementer — uten å påvirke
+                  dokumentflyten rundt dem.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ============================
+       SEKSJON 3: FOOTER
+  ============================= -->
+    <footer>
+      <p>CSS Animation · Transition · Transform</p>
+    </footer>
+  </body>
 </html>
